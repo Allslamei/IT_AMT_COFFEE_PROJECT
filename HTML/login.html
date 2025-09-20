@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="A modern coffee website offering fresh brews, specialty drinks, and premium beans – crafted for every coffee lover.">
+  <meta name="author" content="FTIT2_AMT">
+  <meta name="keywords"name="coffee">
+  <title>Login</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+  <link rel="stylesheet" href="../CSS/login.css">
+  <link rel="icon" type="image/png" href="../images/pngwing.com (3).png">
+</head>
+<body>
+ 
+  <div class="login-box">
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="password" id="password" placeholder="Password" required>
+    <button id="loginBtn">Login</button>
+    <div class="create-account">
+      <i class="fa-solid fa-user-plus"></i> Create Account
+    </div>
+  </div>
+
+  <div class="modal" id="registerModal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Create New Account</h3>
+      <input type="text" id="newName" placeholder="Full Name">
+      <input type="email" id="newEmail" placeholder="Email Address">
+      <input type="password" id="newPassword" placeholder="Password">
+      <button id="registerBtn">Register</button>
+      <button id="backToLoginBtn">Back to Login</button>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+  <script src="../JS/login.js"></script>
+
+
+</body>
+</html>

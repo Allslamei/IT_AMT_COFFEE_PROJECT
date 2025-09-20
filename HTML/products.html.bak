@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>products</title>
+    <link rel="stylesheet" href="../CSS/products.css">
+
+	<!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+	<link rel="stylesheet" type="text/css" href="engine0/style.css" />
+	<script type="text/javascript" src="engine0/jquery.js"></script>
+	<!-- End WOWSlider.com HEAD section --></head>
+<body>  <header >
+        <img src="../images/pngwing.com (3).png" class="logo"  >
+        <h1>Peaceful Corner Coffee</h1>
+        <h3>Your quiet place amid life’s hustle</h3>
+
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="home.html"target="_blank"rel="noopener noreferrer">Home</a></li>
+        <li><a href="products.html"target="_blank"rel="noopener noreferrer">products</a></li>
+        <li><a href="offers.html"target="_blank"rel="noopener noreferrer">Offers</a></li>
+        <li><a href="login.html"target="_blank"rel="noopener noreferrer">login</a></li>
+        <li><a href="menu.html"target="_blank"rel="noopener noreferrer">Menu</a></li>
+        <li><a href="contact .html"target="_blank"rel="noopener noreferrer">Contact</a></li>
+    </nav>
+    </ul>
+     <section id="title">
+      <h3>These are some of our products:</h3>
+    </section>
+
+
+	
+
+</section>    
+</body>
+</html>

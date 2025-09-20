@@ -1,0 +1,84 @@
+body{
+    background-color: rgb(231, 223, 223);
+}
+nav{
+    background-color: rgb(113, 99, 99);
+}
+nav ul li a{
+
+    text-decoration: none;
+     color: aliceblue;
+    
+}
+nav ul{
+    list-style:none;
+   
+}
+nav ul li{
+
+    display: inline-block;
+    margin: 9px;
+   
+  
+}
+nav ul li a:hover{
+
+    color:rgb(231, 223, 223);
+
+}
+
+header{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     max-height:auto;
+     padding: 5px;
+     background-color: rgb(113, 99, 99);
+     overflow: hidden;
+     font-size:10;
+     margin:0px;
+     color: aliceblue;
+     
+
+}
+header img.logo{
+
+    max: height 50px;
+    width: 150px;
+    margin: bottom 5px;
+
+}
+#find{
+    color: rgb(96, 76, 78);
+}
+.Connected ul li a {
+    margin:10px;;
+    text-decoration:none;
+}
+.Connected ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:0;
+    margin:0;
+    list-style:none;
+}
+.fa-solid{
+    color: rgb(96, 76, 78) ;
+}
+.fa-brands{
+    color: rgb(96, 76, 78) ;
+}
+#contact{
+ color: rgb(96, 76, 78);
+
+}
+@media(max-width:786px){
+.Connected ul{
+
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start ;
+}
+
+}
